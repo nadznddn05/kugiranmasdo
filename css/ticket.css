@@ -1,0 +1,319 @@
+@charset "utf-8";
+/* CSS Document */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Helvetica', sans-serif; 
+}
+
+
+h1, h2, button, nav a {
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 60px;
+	margin-left: 150px;
+	margin-right: 150px;
+}
+
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: white; 
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    padding-bottom: 5px;
+    transition: color 0.3s ease; 
+}
+
+
+.nav-links a:hover {
+    color: #d29301;
+}
+
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #d29301;
+    transition: width 0.3s ease;
+}
+
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.btn-concert {
+    background: transparent;
+    border: 2px solid #d29301; 
+    color: #d29301;
+    padding: 12px 40px;
+    border-radius: 50px; 
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+	margin-top: 190px;
+	margin-right: 550px;
+}
+
+.btn-concert:hover {
+    background-color: #d29301;
+    color: white; 
+    box-shadow: 0 0 15px rgba(210, 147, 1, 0.4); 
+}
+
+
+.logo-link {
+    transition: transform 0.3s ease;
+}
+
+.logo-link:hover {
+    transform: scale(1.05); 
+}
+
+.hero {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+
+
+.hero-section {
+    background-color: black; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    width: 100%;
+}
+
+.hero-image-container {
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+}
+
+.hero-img {
+    max-width: 100%; 
+    height: auto;  
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+    --masdo-gold: #d29301;
+}
+
+.tour-section {
+    background-color: black;
+    color: white;
+    padding: 60px 10%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.tour-header h2 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.divider {
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.tour-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 2px solid white; 
+}
+
+
+.tour-date {
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.tour-details {
+    display: flex;
+    gap: 60px;
+    font-size: 1.1rem;
+}
+
+
+.tour-actions {
+    display: flex;
+    gap: 15px;
+}
+.tour-actions a {
+    text-decoration: none;
+    display: inline-block; 
+}
+
+.btn-ticket, .btn-presale {
+    background-color: var(--masdo-gold);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-ticket:hover, .btn-presale:hover {
+    background-color: #f1aa02;
+    transform: translateY(-2px);
+}
+
+.btn-ticket:active {
+    transform: translateY(0);
+}
+.location {
+	margin-left: 180px;
+}
+.location1 {
+	margin-left: 200px;
+}
+
+
+:root {
+    --footer-icon-size: 35px; 
+    --masdo-gold: #d29301;
+}
+
+.main-footer {
+    background-color: black;
+    padding: 40px 0;
+    border-top: 1px solid #111;
+    color: white;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 5%;
+	margin-right: 300px;
+}
+
+.footer-left {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.footer-logo {
+    height: 90px;
+    width: auto;
+
+}
+
+.footer-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+	margin-left: 300px;
+	margin-top: 20px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center; 
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.footer-socials img {
+    width: var(--size, 35px); 
+    height: auto;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.3s ease;
+}
+
+.footer-socials img:hover {
+    transform: scale(1.2);
+    filter: brightness(1.1);
+}
+.copyright {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    white-space: nowrap; 
+    color: white;
+	margin-left: 10px;
+}
+
+
+.footer-right {
+    flex: 1; 
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    background-color: var(--masdo-gold);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+    text-decoration: none;
+}
+#contact {
+    scroll-margin-top: 80px; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
